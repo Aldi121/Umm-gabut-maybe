@@ -1,52 +1,102 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <style>
-    body {
-      min-height: 100vh;
-      background: url(background.gif) no-repeat center center fixed;
-      background-size: cover;
-      color: white;
-    }
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Random</title>
 
-    .main-header {
-      /* website Random */
-text-align: center;      
-font-family: 'Fredoka One';
-font-style: normal;
-font-weight: 400;
-font-size: 96px;
-line-height: 116px;
+    <!-- font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Gochi+Hand&display=swap"
+      rel="stylesheet" />
 
-color: #FFFFFF;
+    <style>
+      body {
+        background: url(background.gif);
+        background-size: cover;
+        color: white;
 
+        max-width: 1280px;
+        margin: auto;
+        padding: 20px;
+      }
 
-    }
+      .main-header {
+        text-align: center;
+        font-family: "Fredoka One";
+        font-size: 60px;
+      }
 
-    .sub-header {
-      /* mau liat apa? */
+      .sub-header {
+        text-align: center;
+        font-family: "Gochi Hand";
+        font-size: 30px;
+      }
 
-text-align: center;   
+      .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 192px;
+        margin-top: auto;
+      }
 
-font-family: 'Gochi Hand';
-font-style: normal;
-font-weight: 400;
-font-size: 64px;
-line-height: 75px;
+      .btn {
+        width: 38%;
+        height: 125px;
+        font-size: 20px;
 
-color: #FFFFFF;
+        border: none;
+        border-radius: 15px;
 
+        background: rgba(0, 0, 0, 0.5);
+        color: white;
+        font-family: "Gochi Hand";
+        font-size: 64px;
 
-    }
-  </style>
-</head>
-<body>
-  <div class="header">
+        background-size: cover; /* WAJIB */
+        background-position: center; /* WAJIB */
+        background-repeat: no-repeat; /* TAMBAHAN */
+      }
+
+      .btn-windah {
+        background-image: url(Windah\ menarik.png);
+         background-size: 100% 100%;  
+      }
+
+      .btn-moba {
+        background-image: url(keputihan.jpg);
+        background-size: 100% 100%;
+      }
+
+      .btn-teman {
+        background-image: url(fren.jpg);
+         background-size: 100% 100%;
+      }
+
+      .btn-lainnya {
+        background-image: url(ino.jpeg);
+         background-size: 100% 100%;
+      }
+
+      /* biar di HP jadi 1 kolom */
+      @media (max-width: 600px) {
+        .btn {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
     <h1 class="main-header">Website Random</h1>
     <h2 class="sub-header">mau liat apa?</h2>
-  </div>
-</body>
+
+    <div class="menu">
+      <button class="btn btn-windah" href="windah">Windah</button>
+      <button class="btn btn-moba" href="emel">Moba Lejen</button>
+      <button class="btn btn-teman" href="teman">Teman</button>
+      <button class="btn btn-lainnya" href="lainnya">Lainnya</button>
+    </div>
+  </body>
 </html>
